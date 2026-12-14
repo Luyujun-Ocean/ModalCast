@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this software or the released reference tables, please cite the associated article and this repository."
+title: "ModalCast: A Stochastic Modal Decoder for Probabilistic Coral Reef Heat-Stress Warnings From Satellite SST"
+type: software
+version: 1.0.0
+date-released: "2026-12-15"
+authors:
+  - family-names: "Lu"
+    given-names: "Yujun"
+    affiliation: "School of Marine Technology and Equipment, Hainan University"
+    orcid: "https://orcid.org/0009-0005-1924-6961"
+  - family-names: "Yang"
+    given-names: "Changen"
+    affiliation: "School of Marine Technology and Equipment, Hainan University"
+    orcid: "https://orcid.org/0009-0003-8246-6575"
+  - family-names: "Liang"
+    given-names: "Xi"
+    affiliation: "School of Marine Technology and Equipment, Hainan University"
+  - family-names: "Jiang"
+    given-names: "Mingyi"
+    affiliation: "School of Marine Technology and Equipment, Hainan University"
+  - family-names: "Ding"
+    given-names: "Juncheng"
+    affiliation: "School of Marine Biology and Fisheries, Hainan University"
+  - family-names: "Zuo"
+    given-names: "Kefei"
+    affiliation: "School of Marine Biology and Fisheries, Hainan University"
+  - family-names: "Dan"
+    given-names: "Zhuolin"
+    affiliation: "School of Marine Biology and Fisheries, Hainan University"
+  - family-names: "Huang"
+    given-names: "Wenguo"
+    affiliation: "Hainan Marine Monitoring and Forecasting Center"
+  - family-names: "Luo"
+    given-names: "Jian"
+    affiliation: "School of Marine Biology and Fisheries, Hainan University"
+  - family-names: "Zhou"
+    given-names: "Zhi"
+    affiliation: "School of Marine Biology and Fisheries, Key Laboratory of Tropical Hydrobiology and Biotechnology of Hainan Province, Hainan University"
+    orcid: "https://orcid.org/0009-0002-2205-5718"
+license: AGPL-3.0-only
+repository-code: "https://github.com/Luyujun-Ocean/ModalCast"
+keywords:
+  - coral bleaching
+  - Degree Heating Weeks
+  - early warning
+  - probabilistic forecasting
+  - satellite sea surface temperature
+  - stochastic modal decoder

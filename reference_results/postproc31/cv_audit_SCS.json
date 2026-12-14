@@ -1,0 +1,223 @@
+{
+  "archive_years": [
+    1982,
+    2012
+  ],
+  "actual_target_years": [
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012
+  ],
+  "note": "The first archive year supplies the trailing background; no artificial 1982 targets are added.",
+  "n_fit_samples": 10791,
+  "folds": [
+    {
+      "heldout_year": 1983,
+      "n_fit_issues": 10131,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1984,
+      "n_fit_issues": 10032,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1985,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1986,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1987,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1988,
+      "n_fit_issues": 10032,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1989,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1990,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1991,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1992,
+      "n_fit_issues": 10032,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1993,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1994,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1995,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1996,
+      "n_fit_issues": 10032,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1997,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1998,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 1999,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 2000,
+      "n_fit_issues": 10032,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 2001,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 2002,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 2003,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 2004,
+      "n_fit_issues": 10032,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 2005,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 2006,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 2007,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 2008,
+      "n_fit_issues": 10032,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 2009,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 2010,
+      "n_fit_issues": 10033,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 2011,
+      "n_fit_issues": 10129,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    },
+    {
+      "heldout_year": 2012,
+      "n_fit_issues": 10494,
+      "purged_window_days_before": 84,
+      "purged_window_days_after": 364
+    }
+  ],
+  "utc": "2026-12-12T07:18:08.036425+00:00"
+}

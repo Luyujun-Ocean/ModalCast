@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modalcast"
+version = "1.0.0"
+description = "Stochastic Modal Decoder for probabilistic coral reef heat-stress warnings from satellite sea surface temperature"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [
+  {name = "Yujun Lu"},
+  {name = "Changen Yang"},
+  {name = "Xi Liang"},
+  {name = "Mingyi Jiang"},
+  {name = "Juncheng Ding"},
+  {name = "Kefei Zuo"},
+  {name = "Zhuolin Dan"},
+  {name = "Wenguo Huang"},
+  {name = "Jian Luo"},
+  {name = "Zhi Zhou"},
+]
+dependencies = [
+  "numpy>=1.26,<3",
+  "pandas>=2.0,<3",
+  "scipy>=1.11",
+  "scikit-learn>=1.3",
+  "torch>=2.2",
+]
+
+[project.optional-dependencies]
+data = [
+  "xarray>=2023.1",
+  "netCDF4>=1.6",
+  "requests>=2.31",
+]
+test = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/Luyujun-Ocean/ModalCast"
+Repository = "https://github.com/Luyujun-Ocean/ModalCast"
+Issues = "https://github.com/Luyujun-Ocean/ModalCast/issues"
+
+[tool.setuptools.packages.find]
+include = ["coral*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

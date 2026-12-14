@@ -1,0 +1,5 @@
+Sea region,Temporal resolution,Spatial resolution,Temporal range,Longitude range,Latitude range,Ocean cells,Reef cells,Surveys (all / 2016–2025)
+South China Sea (SCS),Daily,0.25° × 0.25°,1982.01.01–2025.12.31,104°E to 124°E,2°N to 26°N,5474,150,4685 / 1893
+Coral Triangle (CT),Daily,0.25° × 0.25°,1982.01.01–2025.12.31,115°E to 141°E,11°S to 5°N,5464,93,2259 / 1313
+Great Barrier Reef (GBR),Daily,0.25° × 0.25°,1982.01.01–2025.12.31,142°E to 158°E,26°S to 8°S,3250,46,1049 / 391
+Caribbean Sea (CAR),Daily,0.25° × 0.25°,1982.01.01–2025.12.31,90°W to 58°W,8°N to 28°N,8508,227,2649 / 538

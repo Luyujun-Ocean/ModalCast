@@ -1,0 +1,17 @@
+* text=auto eol=lf
+*.npz binary
+*.pt binary
+*.pdf binary
+*.png binary
+*.csv text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.cff text eol=lf
+*.txt text eol=lf
+LICENSE text eol=lf
+MANIFEST.sha256 text eol=lf
+# Reference summary tables are kept byte-for-byte so SHA-256 values in MANIFEST.sha256 match every checkout.
+reference_results/** -text

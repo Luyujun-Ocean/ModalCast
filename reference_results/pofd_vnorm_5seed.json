@@ -1,0 +1,36 @@
+{
+  "source": "extra_manuscript_metrics_vnorm.json::rel_curves_regional (exact 17 discrete p=k/16 counts)",
+  "lead": 84,
+  "models": {
+    "variance_norm": {
+      "n_total": 9210600,
+      "n_events": 1021265,
+      "pod_at_pofd5_pct": 63.47108460037807,
+      "pod_at_pofd10_pct": 77.02402988864804
+    },
+    "DP_AR": {
+      "n_total": 1842120,
+      "n_events": 204253,
+      "pod_at_pofd5_pct": 59.59452742133369,
+      "pod_at_pofd10_pct": 73.51813069075985
+    },
+    "LIM": {
+      "n_total": 1842120,
+      "n_events": 204253,
+      "pod_at_pofd5_pct": 58.97845232148743,
+      "pod_at_pofd10_pct": 73.33811913368133
+    },
+    "analog_ens": {
+      "n_total": 1842120,
+      "n_events": 204253,
+      "pod_at_pofd5_pct": 63.635449414867885,
+      "pod_at_pofd10_pct": 76.45459861576627
+    },
+    "emos_schaake": {
+      "n_total": 1842120,
+      "n_events": 204253,
+      "pod_at_pofd5_pct": 61.413179701607426,
+      "pod_at_pofd10_pct": 76.42680428313383
+    }
+  }
+}
